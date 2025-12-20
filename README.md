@@ -85,7 +85,7 @@ Result Display with Confidence & Emoji
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/sentiment-analysis.git
+git clone https://github.com/ayman401/sentiment-analysis.git
 cd sentiment-analysis
 ```
 
@@ -377,3 +377,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - **Inspiration:** Real-world sentiment analysis applications
 - **Tools & Libraries:** Streamlit, scikit-learn, pandas, NumPy, NLTK
 - **Community:** Stack Overflow, GitHub discussions
+
